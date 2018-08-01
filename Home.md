@@ -2,17 +2,21 @@ Funda competition reference rule
 
 One account per participant
 You cannot sign up to DACON from multiple accounts and therefore you cannot submit from multiple accounts.
+
 No private sharing outside teams
 Privately sharing code or data outside of teams is not permitted. It's okay to share code if made available to all participants on the forums.
+
 Submission Limits
 You may select up to 1 final submission for judging.
+
 Competition Timeline
 #1: 13 Aug. ~ 13 Sep.
 #2: 13 Sep. ~ 13 Oct.
 #3: 13 Oct. ~ 13 Nov.
+
 SPECIFIC COMPETITION RULES
-COMPETITION TITLE (the 'Competition'): 
-COMPETITION SPONSOR: FUNDA
+COMPETITION TITLE (the 'Competition'): ??
+COMPETITION SPONSOR: ZPER ALLIANCE
 COMPETITION SPONSOR ADDRESS: Dreamplus 14F, 311, Gangnam-daero, Seocho-gu, Seoul, Republic of Korea
 COMPETITION WEBSITE: http://kdacon.cafe24.com/home 
 
@@ -35,17 +39,23 @@ PRIZES
 
 WINNER LICENSE TYPE: Non-Exclusive License
 Competitions are open to residents of the Korea and worldwide, except if you are a resident of Crimea, Cuba, Iran, Syria, North Korea, Sudan, or are subject to Korea export controls or sanctions, then you may not enter the Competition. Other local rules and regulations may apply to you, so please check your local laws to ensure that you are eligible to participate in skills-based competitions.
+
 ENTRY IN THIS COMPETITION CONSTITUTES YOUR ACCEPTANCE OF THESE OFFICIAL COMPETITION RULES.
 The Competition named above is a skills-based competition to promote and further the field of data science. You must register via the Competition Website to enter. Your competition submissions ("Submissions") must conform to the requirements stated on the Competition Website. Your Submissions will be scored based on the evaluation metric described on the Competition Website. Subject to compliance with the Competition Rules, Prizes described on the Competition Website, if any, will be awarded to participants with the best scores, based on the merits of the data science models submitted. See below for the complete Competition Rules.
 The Competition named above is a skills-based competition to promote and further the field of data science. You must register via the Competition Website to enter. Your competition submissions ("Submissions") must conform to the requirements stated on the Competition Website. Your Submissions will be scored based on the evaluation metric described on the Competition Website. Subject to compliance with the Competition Rules, Prizes described on the Competition Website, if any, will be awarded to participants with the best scores, based on the merits of the data science models submitted. See below for the complete Competition Rules.
+
 A. SPECIFIC COMPETITION RULES
 In addition to the provisions of the General Competition Rules below, you understand and agree to these Specific Competition Rules required by the Competition Sponsor:
+
 WINNER LICENSE
 You will grant Competition Sponsor the following license(s) with respect to your Submission if you are a Competition winner:
 Non-Exclusive: You will grant to Competition Sponsor and its designees a worldwide, non-exclusive, sub-licensable, transferable, fully paid-up, royalty-free, perpetual, irrevocable right to use, reproduce, distribute, create derivative works of, publicly perform, publicly display, digitally perform, make, have made, sell, offer for sale and import your winning Submission and the source code used to generate the Submission, in any media now known or developed in the future, for any purpose whatsoever, commercial or otherwise, without further approval by or payment to Participant.
+
 Note on External Data Use
 As described in section 7(c) in these competition rules below, external data is not allowed. Pre-trained models may be used to construct the algorithms. Please specify which pre-trained model(s) you are using via specified discussion post.
+
 B. GENERAL COMPETITION RULES
+
 1. BINDING AGREEMENT.
 To enter the Competition, you must agree to these Official Competition Rules, which incorporate by reference the provisions and content of the Competition Website and any Specific Competition Rules above (collectively, the "Rules"). Please read these Rules carefully before entry to ensure you understand and agree. You agree that submission of an entry in the Competition constitutes agreement to these Rules. You may not submit an entry to the Competition and are not eligible to receive the prizes described in these Rules unless you agree to these Rules. These Rules form a binding legal agreement between you and the Competition Sponsor with respect to the Competition.
 
@@ -56,7 +66,7 @@ The Competition Sponsor reserves the right to verify eligibility and to adjudica
 B. Unless otherwise stated in the Specific Competition Rules above or prohibited by internal policies of the Competition Entities, employees, interns, contractors, officers and directors of Competition Entities may enter and participate in the Competition, but are not eligible to win any Prizes. "Competition Entities" means the Competition Sponsor, DACON Inc., and their respective parent companies, subsidiaries and affiliates. If you are such a participant from a Competition Entity, you are subject to all applicable internal policies of your employer with respect to your participation.
 
 3. SPONSOR AND HOSTING PLATFORM.
-The Competition is sponsored by Competition Sponsor named above. The Competition is hosted on behalf of Competition Sponsor by DACON Inc. ("DACON"). DACON is an independent contractor of Competition Sponsor, and is not a party to this or any agreement between you and Competition Sponsor. You understand that DACON has no responsibility with respect to selecting the potential Competition winner(s) or awarding any Prizes. DACON will perform certain administrative functions relating to hosting the Competition, and you agree to abide by the provisions relating to DACON under these Rules. As a DACON.com account holder and user of the DACON competition platform, remember you have accepted and are subject to the DACON Terms of Service at www.DACON.com/terms in addition to these Rules.
+The Competition is sponsored by Competition Sponsor named above. The Competition is hosted on behalf of Competition Sponsor by DACON Inc. ("DACON"). DACON is an independent contractor of Competition Sponsor, and is not a party to this or any agreement between you and Competition Sponsor. You understand that DACON has no responsibility with respect to selecting the potential Competition winner(s) or awarding any Prizes. DACON will perform certain administrative functions relating to hosting the Competition, and you agree to abide by the provisions relating to DACON under these Rules. As a DACON account holder and user of the DACON competition platform, remember you have accepted and are subject to the DACON Terms of Service in addition to these Rules.
 
 4. COMPETITION PERIOD.
 The Competition will run from the Start Date and time to the End Date and time, as set forth on the Competition Website. The Competition Period and Submission deadlines are subject to change, and Competition Sponsor may introduce additional hurdle deadlines during the Competition. Any updated or additional deadlines will be publicized on the Competition Website. It is your responsibility to check the Competition Website regularly to stay informed of any deadline changes. YOU ARE RESPONSIBLE FOR DETERMINING THE CORRESPONDING TIME ZONE IN YOUR LOCATION.
@@ -81,7 +91,7 @@ A. Private Code Sharing. Unless otherwise specifically permitted under the Compe
 B. Public Code Sharing. You are permitted to publicly share source or executable code developed in connection with or based upon the Competition Data, or otherwise relevant to the Competition, provided that such public sharing does not violate the intellectual property rights of any third party. Further, you are required to share via the DACON platform on the discussion forum or kernels associated specifically with the Competition for the benefit of all competitors. By so sharing, you are deemed to have licensed the shared code under any of the eligible Open Source licenses listed below.
 C. Use of Open Source. Unless otherwise stated in the Specific Competition Rules above, if Open Source code is used in the model to general the Submission, then you must only use Open Source code licensed under an Open Source Initiative-approved license (see www.opensource.org) that in no event limits commercial use of such code or model containing or depending on such code.
 
-9. DETERMINING WINNERS: 
+9. DETERMINING WINNERS.
 Each Submission will be scored and ranked by the evaluation metric stated on the Competition Website. During the Competition, the current ranking will be visible on the Competition Website's leaderboard. The potential winner(s) are determined solely by the leaderboard ranking on the private leaderboard as stated on the Competition Website, subject to compliance with these Rules.
 In the event of a tie, the Submission that was entered first to the Competition will be the winner. In the event a potential winner is disqualified for any reason, the Submission that received the next highest score rank will be chosen as the potential winner.
 DACON will notify the potential winner(s) by email. If a potential winner does not respond to the notification attempt within five (5) days from the first notification attempt, then such potential winner will be disqualified and an alternate potential winner will be selected from among all eligible entries received based on the Competition’s judging criteria.
@@ -104,7 +114,7 @@ You are not eligible to receive any prize if you do not meet the Eligibility req
 ALL TAXES IMPOSED ON PRIZES ARE THE SOLE RESPONSIBILITY OF THE WINNERS. Payments to potential winners are subject to the express requirement that they submit all documentation requested by Competition Sponsor or DACON for compliance with applicable state, federal, local and foreign (including provincial) tax reporting and withholding requirements. Prizes will be net of any taxes that Competition Sponsor is required by law to withhold. If a potential winner fails to provide any required documentation or comply with applicable laws, the Prize may be forfeited and Competition Sponsor may select an alternative potential winner. 
 
 13. GENERAL CONDITIONS.  
-All federal, state, provincial and local laws and regulations apply. Competition Sponsor reserves the right to disqualify any entrant from the Competition if the Competition Sponsor reasonably believes that the entrant has attempted to undermine the legitimate operation of the Competition by cheating, deception, or other unfair playing practices or abuses, threatens or harasses any other entrants, Competition Sponsor or DACON.
+All Korean state and local laws and regulations apply. Competition Sponsor reserves the right to disqualify any entrant from the Competition if the Competition Sponsor reasonably believes that the entrant has attempted to undermine the legitimate operation of the Competition by cheating, deception, or other unfair playing practices or abuses, threatens or harasses any other entrants, Competition Sponsor or DACON.
 
 14. PUBLICITY.
 By accepting a Prize, you agree that Competition Sponsor, DACON and its affiliates may use your name and likeness for advertising and promotional purposes without additional compensation, unless prohibited by law.
