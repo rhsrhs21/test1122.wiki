@@ -1,4 +1,4 @@
-Funda competition reference rule
+Rules - Predicting sales of business
 
 One account per participant
 You cannot sign up to DACON from multiple accounts and therefore you cannot submit from multiple accounts.
@@ -10,35 +10,23 @@ Submission Limits
 You may select up to 1 final submission for judging.
 
 Competition Timeline
-#1: 13 Aug. ~ 13 Sep.
-#2: 13 Sep. ~ 13 Oct.
-#3: 13 Oct. ~ 13 Nov.
+13 Aug. ~ 13 Sep.
 
 SPECIFIC COMPETITION RULES
-COMPETITION TITLE (the 'Competition'): ??
-COMPETITION SPONSOR: ZPER ALLIANCE
+COMPETITION TITLE (the 'Competition'): Predicting sales of business! 
+COMPETITION SPONSOR: ZPER
 COMPETITION SPONSOR ADDRESS: Dreamplus 14F, 311, Gangnam-daero, Seocho-gu, Seoul, Republic of Korea
 COMPETITION WEBSITE: http://kdacon.cafe24.com/home 
 
 
 PRIZES
-#1 total prizes : $8,500 + 100,000ZPR (13 Aug. ~ 13 Sep.)
+total prizes : $8,500 + 100,000ZPR
 1st place : $5,000 + 100,000ZPR
 2nd place : $2,500
 3rd place : $1,000
 
-#2 total prizes : $3,500 + 40,000ZPR (13 Sep. ~ 13 Oct.)
-1st place : $2,000 + 40,000ZPR
-2nd place : $1,000
-3rd place : $500
-
-#3 total prizes : $18,000 + 200,000ZPR (13 Oct. ~ 13 Nov.)
-1st place : $10,000 + 200,000ZPR
-2nd place : $5,000
-3rd place : $3,000
-
 WINNER LICENSE TYPE: Non-Exclusive License
-Competitions are open to residents of the Korea and worldwide, except if you are a resident of Crimea, Cuba, Iran, Syria, North Korea, Sudan, or are subject to Korea export controls or sanctions, then you may not enter the Competition. Other local rules and regulations may apply to you, so please check your local laws to ensure that you are eligible to participate in skills-based competitions.
+Competitions are open to residents of the Korea and worldwide, except if for any reason you live in a country where you can not transfer foreign currency in Korea(like Crimea, Cuba, Iran, Syria, North Korea, Sudan, etc.), then you may not enter the Competition. Other local rules and regulations may apply to you, so please check your local laws to ensure that you are eligible to participate in skills-based competitions.
 
 ENTRY IN THIS COMPETITION CONSTITUTES YOUR ACCEPTANCE OF THESE OFFICIAL COMPETITION RULES.
 The Competition named above is a skills-based competition to promote and further the field of data science. You must register via the Competition Website to enter. Your competition submissions ("Submissions") must conform to the requirements stated on the Competition Website. Your Submissions will be scored based on the evaluation metric described on the Competition Website. Subject to compliance with the Competition Rules, Prizes described on the Competition Website, if any, will be awarded to participants with the best scores, based on the merits of the data science models submitted. See below for the complete Competition Rules.
@@ -55,12 +43,11 @@ Note on External Data Use
 As described in section 7(c) in these competition rules below, external data is not allowed. Pre-trained models may be used to construct the algorithms. Please specify which pre-trained model(s) you are using via specified discussion post.
 
 B. GENERAL COMPETITION RULES
-
 1. BINDING AGREEMENT.
 To enter the Competition, you must agree to these Official Competition Rules, which incorporate by reference the provisions and content of the Competition Website and any Specific Competition Rules above (collectively, the "Rules"). Please read these Rules carefully before entry to ensure you understand and agree. You agree that submission of an entry in the Competition constitutes agreement to these Rules. You may not submit an entry to the Competition and are not eligible to receive the prizes described in these Rules unless you agree to these Rules. These Rules form a binding legal agreement between you and the Competition Sponsor with respect to the Competition.
 
 2. ELIGIBILITY. 
-A. To be eligible to enter the Competition, you must be: (i) a registered account holder at http://kdacon.cafe24.com/; (ii) not a resident of Crimea, Cuba, Iran, Syria, North Korea, or Sudan; and (iii) not a person or representative of an entity under Korea export controls or sanctions 
+A. To be eligible to enter the Competition, you must be: (i) a registered account holder at http://kdacon.cafe24.com/; ii) not a person or representative of an entity under Korea export controls or sanctions 
 If you are entering as a representative of a company, educational institution or other legal entity, or on behalf of your employer, these rules are binding on you, individually, and the entity you represent or are an employee. If you are acting within the scope of your employment, as an employee, contractor, or agent of another party, you warrant that such party has full knowledge of your actions and has consented thereto, including your potential receipt of a Prize. You further warrant that your actions do not violate your employer's or entity's policies and procedures.
 The Competition Sponsor reserves the right to verify eligibility and to adjudicate on any dispute at any time. If you provide any false information relating to the Competition concerning your identity, residency, mailing address, telephone number, email address, ownership of right, or information required for entering the Competition, you may be immediately disqualified from the Competition.
 B. Unless otherwise stated in the Specific Competition Rules above or prohibited by internal policies of the Competition Entities, employees, interns, contractors, officers and directors of Competition Entities may enter and participate in the Competition, but are not eligible to win any Prizes. "Competition Entities" means the Competition Sponsor, DACON Inc., and their respective parent companies, subsidiaries and affiliates. If you are such a participant from a Competition Entity, you are subject to all applicable internal policies of your employer with respect to your participation.
@@ -78,7 +65,7 @@ If the Competition is a multi-stage competition with temporally separate trainin
 Submissions are void if they are in whole or part illegible, incomplete, damaged, altered, counterfeit, obtained through fraud, or late. Competition Sponsor reserves the right to disqualify any entrant who makes a Submission that does not meet the Requirements.
 
 6. INDIVIDUALS.
-A. Individual Account. You may make Submissions only under one, unique DACON.com account. You will be disqualified if you make Submissions through more than one DACON account, or attempt to falsify an account to act as your proxy. You may submit up to the maximum number of Submissions per day as specified on the Competition Website.
+A. Individual Account. You may make Submissions only under one, unique DACON.com account. You will be disqualified if you make Submissions through more than one DACON account, or attempt to falsify an account to act as your proxy. 
 
 7. COMPETITION DATA.
 "Competition Data" means the data or datasets available from the Competition Website for the purpose of use in the Competition, including any prototype or executable code provided on the Competition Website.
