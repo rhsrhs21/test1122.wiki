@@ -26,7 +26,7 @@ total prizes : $8,500 + 100,000ZPR
 3rd place : $1,000
 
 WINNER LICENSE TYPE: Non-Exclusive License
-Competitions are open to residents of the Korea and worldwide, except if for any reason you live in a country where you can not transfer foreign currency in Korea(like Crimea, Cuba, Iran, Syria, North Korea, Sudan, etc.), then you may not enter the Competition. Other local rules and regulations may apply to you, so please check your local laws to ensure that you are eligible to participate in skills-based competitions.
+Competitions are open to residents of the Korea and worldwide, except if for any reason you live in a country where you can not transfer foreign currency in Korea (like Crimea, Cuba, Iran, Syria, North Korea, Sudan, etc.), then you may not enter the Competition. Other local rules and regulations may apply to you, so please check your local laws to ensure that you are eligible to participate in skills-based competitions.
 
 ENTRY IN THIS COMPETITION CONSTITUTES YOUR ACCEPTANCE OF THESE OFFICIAL COMPETITION RULES.
 The Competition named above is a skills-based competition to promote and further the field of data science. You must register via the Competition Website to enter. Your competition submissions ("Submissions") must conform to the requirements stated on the Competition Website. Your Submissions will be scored based on the evaluation metric described on the Competition Website. Subject to compliance with the Competition Rules, Prizes described on the Competition Website, if any, will be awarded to participants with the best scores, based on the merits of the data science models submitted. See below for the complete Competition Rules.
